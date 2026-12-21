@@ -11,7 +11,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-006A4E" alt="MIT license"></a>
   <a href="https://github.com/Bunon-Fabrics/kothabunon-core/discussions"><img src="https://img.shields.io/badge/discussions-join-F42A41" alt="Discussions"></a>
-  <a href="https://kothabunon.org"><img src="https://img.shields.io/badge/website-kothabunon.org-16211C" alt="Website"></a>
+  <a href="https://kotha.bunonfabrics.com"><img src="https://img.shields.io/badge/website-kothabunon.org-16211C" alt="Website"></a>
 </p>
 
 ---
@@ -36,18 +36,18 @@ speak, let go, and the text appears where your cursor is.
 ## Install
 
 ```bash
-curl -fsSL https://kothabunon.org/install.sh | sh      # macOS, Linux
+curl -fsSL https://kotha.bunonfabrics.com/install.sh | sh      # macOS, Linux
 ```
 
 ```powershell
-irm https://kothabunon.org/install.ps1 | iex           # Windows
+irm https://kotha.bunonfabrics.com/install.ps1 | iex           # Windows
 ```
 
-Or download from [kothabunon.org/download.html](https://kothabunon.org/download.html).
-Guides: [macOS](https://kothabunon.org/docs/macos.html) ·
-[Windows](https://kothabunon.org/docs/windows.html) ·
-[Linux](https://kothabunon.org/docs/linux.html) ·
-[Cloud & API keys](https://kothabunon.org/docs/cloud.html).
+Or download from [kothabunon.org/download.html](https://kotha.bunonfabrics.com/download.html).
+Guides: [macOS](https://kotha.bunonfabrics.com/docs/macos.html) ·
+[Windows](https://kotha.bunonfabrics.com/docs/windows.html) ·
+[Linux](https://kotha.bunonfabrics.com/docs/linux.html) ·
+[Cloud & API keys](https://kotha.bunonfabrics.com/docs/cloud.html).
 
 ## Repositories
 
@@ -55,7 +55,7 @@ Guides: [macOS](https://kothabunon.org/docs/macos.html) ·
 |---|---|
 | [kothabunon-desktop](https://github.com/Bunon-Fabrics/kothabunon-desktop) | **The app** for macOS, Windows and Linux: Bangla models, language keys, cloud fallback, guided setup |
 | **kothabunon-core** (this repo) | Shared Rust core for the coming mobile apps, CLI for model testing, docs, roadmap, brand |
-| [website](https://github.com/Bunon-Fabrics/kothabunon-website) | [kothabunon.org](https://kothabunon.org) and the install scripts |
+| [website](https://github.com/Bunon-Fabrics/kothabunon-website) | [kothabunon.org](https://kotha.bunonfabrics.com) and the install scripts |
 
 ## This repo
 
