@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/kothabunon-banner.webp" alt="Kothabunon" width="100%">
+  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/banner.jpeg" alt="Kothabunon" width="100%">
 </p>
 
 <p align="center">
@@ -72,9 +72,7 @@ cargo test --workspace
 cargo run -p kothabunon-cli -- transcribe samples/hello.wav --mode bangla --model models/ggml-small.bin
 ```
 
-## Made by
 
-**TA Shanto** · [tashanto.com](https://tashanto.com)
 
 ## Contributing
 
@@ -89,6 +87,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUC
 
 ## License
 
-[MIT](LICENSE). Credits and third-party notices: see the desktop app's `NOTICE.md` (it began from [Handy](https://github.com/cjpais/Handy) by CJ Pais, MIT). The Hind Siliguri font in the logo is under the [SIL Open Font License](assets/brand/fonts/HindSiliguri-OFL.txt).
+[MIT](LICENSE)
+
 
 
