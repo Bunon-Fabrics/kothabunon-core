@@ -1,0 +1,25 @@
+/target
+**/*.rs.bk
+.DS_Store
+
+# Internal tooling — never commit to public repos
+.claude/
+.claude/**/
+*.zip
+*.tar.gz
+internal-notes/
+*.tmp
+
+# Models are large: download them, never commit them
+/models/*
+!/models/README.md
+
+# Voice recordings may be personal
+/samples/*
+!/samples/README.md
+
+# Platform build output
+/apps/**/build/
+/apps/**/.gradle/
+/apps/**/DerivedData/
+*.xcuserstate

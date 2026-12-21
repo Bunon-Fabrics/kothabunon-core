@@ -1,0 +1,17 @@
+[package]
+name = "kothabunon-cli"
+description = "Command-line prototype for Kothabunon voice typing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "kothabunon"
+path = "src/main.rs"
+
+[dependencies]
+kothabunon-core.workspace = true
+clap.workspace = true
+anyhow.workspace = true
