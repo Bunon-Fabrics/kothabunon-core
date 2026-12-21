@@ -283,8 +283,8 @@ private fun Home(prefs: Prefs, resumes: Int, changeEngine: () -> Unit) {
         StepCard("How to use", "Open any app and tap a text field. Tap the mic to start and tap again to finish, or hold it and let go. Use the বাংলা and English chips to pick the language. Long-press the globe key to switch keyboards.") {}
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             Text("Free and open source (MIT)", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            TextButton({ ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://Kothabunon.tashanto.com"))) }) { Text("Kothabunon.tashanto.com") }
-            Text("Made by TA Shanto · tashanto.com", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+            TextButton({ ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://Kothabunon.kothabunon.org"))) }) { Text("Kothabunon.kothabunon.org") }
+            Text("Made by TA Shanto · kothabunon.org", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
         }
     }
 }

@@ -32,7 +32,7 @@ Rewriting in "raw Rust" with a native GUI was considered and rejected for now:
 ## Done in the following pass
 
 - Product is Kothabunon everywhere (binary, config, paths, UI, docs, installers); the engine
-  credit lives in About, README, NOTICE and LICENSE. Dev credit: TA Shanto, tashanto.com.
+  credit lives in About, README, NOTICE and LICENSE. Dev credit: TA Shanto, kothabunon.org.
 - Bangla interface (partial: core screens; the rest falls back to English).
 - Recording pill shows **BN** / **EN** for the active key.
 - Website: download page, docs for every OS, terminal installers, privacy; HTTPS.
