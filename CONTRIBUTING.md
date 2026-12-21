@@ -15,7 +15,7 @@ Issues and PRs are welcome in **English or Bangla**.
 ## Development setup
 
 ```bash
-git clone https://github.com/Kothabunon/Kothabunon
+git clone https://github.com/Bunon-Fabrics/kothabunon-core
 cd Kothabunon
 cargo test --workspace
 cargo run -p Kothabunon-cli -- translit "আমি বাংলায় কথা বলি।"
