@@ -14,7 +14,7 @@ Order matters: prove Bangla accuracy first, then build UIs.
 
 ## Phase 2: Desktop app (macOS, Windows, Linux)
 See [decision 0001](decisions/0001-desktop-architecture.md) and
-[Kothabunon-desktop](https://github.com/Kothabunon/Kothabunon-desktop).
+[Kothabunon-desktop](https://github.com/Bunon-Fabrics/kothabunon-core-desktop).
 - [x] App id, branding, installers for all three OSes
 - [x] Bangla models first: Qwen3-ASR 0.6B Bangla, Bengali.AI Whisper medium
 - [x] Per-language keys (Bangla / English), each with its own model

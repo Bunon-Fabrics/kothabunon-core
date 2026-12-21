@@ -1,6 +1,6 @@
 ﻿# 0001: Desktop app architecture
 
-- **Status:** accepted and implemented in [Kothabunon-desktop](https://github.com/Kothabunon/Kothabunon-desktop)
+- **Status:** accepted and implemented in [Kothabunon-desktop](https://github.com/Bunon-Fabrics/kothabunon-core-desktop)
 - **Date:** 2026-11-16
 
 ## Decision
