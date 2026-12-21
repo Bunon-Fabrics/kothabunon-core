@@ -1,9 +1,9 @@
-<p align="center">
-  <img src="assets/brand/lockups/kothabunon-horizontal-light.svg" alt="Kothabunon" width="420">
+﻿<p align="center">
+  <img src="https://raw.githubusercontent.com/Bunon-Fabrics/kothabunon-core/main/assets/brand/kothabunon-banner.webp" alt="Kothabunon" width="100%">
 </p>
 
 <p align="center">
-  <b>Speak. It's written.</b> · <b>বলুন, লেখা হয়ে যাবে।</b><br>
+  <b>কথাবুনন — এসো বাংলায় কথা বুনি।</b><br>
   Open-source voice typing in Bangla and English, in any app.<br>
   macOS · Windows · Linux, with Android and iOS on the way.
 </p>
@@ -90,3 +90,5 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUC
 ## License
 
 [MIT](LICENSE). Credits and third-party notices: see the desktop app's `NOTICE.md` (it began from [Handy](https://github.com/cjpais/Handy) by CJ Pais, MIT). The Hind Siliguri font in the logo is under the [SIL Open Font License](assets/brand/fonts/HindSiliguri-OFL.txt).
+
+
